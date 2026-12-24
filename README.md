@@ -28,3 +28,5 @@ An AI agent that automatically fetches LeetCode's Daily Challenge, solves it in 
    ```
    - On the first run, log in to LeetCode in the opened browser window and press `Enter` in the terminal. Your session is saved in `browser_profile/` so you won't need to log in every day.
    - If Cloudflare/CAPTCHA appears, the terminal will beep and pause until you complete it and press `Enter`.
+
+Thank you
