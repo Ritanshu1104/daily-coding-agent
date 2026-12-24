@@ -1,4 +1,4 @@
-# Free LeetCode Daily Solver Agent
+# Free LeetCode and GFG Daily Solver Agent
 
 An AI agent that automatically fetches LeetCode's Daily Challenge, solves it in **Python3** using a **100% free LLM** (Google Gemini free tier or local Ollama), submits it via Playwright, and pauses to alert you whenever **bot verification (CAPTCHA/Cloudflare)** or login is needed.
 
